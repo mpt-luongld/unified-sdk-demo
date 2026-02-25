@@ -30,10 +30,10 @@ function App() {
   });
   const [events, setEvents] = useState<EventLog[]>([]);
   const [config, setConfig] = useState({
-    serverUrl: '',
-    user: '',
-    password: '',
-    realm: '',
+    serverUrl: 'ws://101.99.20.58:7080',
+    user: '100000',
+    password: 'YzIyNGJhMjJiYWMzMmE4ZjY=',
+    realm: 'superxayah.metechvn.com',
   });
 
   const sdkRef = useRef<UnifiedSDK | null>(null);
@@ -164,8 +164,8 @@ function App() {
       await sdkRef.current.makeCall({
         destination,
         context: {
-          source: 'react-demo',
-          timestamp: Date.now(),
+          cif: 'custom01',
+          uid: 'daylacallid'
         },
       });
     } catch (error) {
